@@ -1,0 +1,16 @@
+[
+  {
+    "Id": "e419e0d4-c002-4bff-94f0-7e7f5b760a2f",
+    "Name": "Lunar",
+    "Price": 50,
+    "DurationInDays": 30,
+    "MaxSubscriptionsPerClient": 1
+  },
+  {
+    "Id": "b6a59731-7200-4e90-a5e2-5bcc89e172bf",
+    "Name": "Anual",
+    "Price": 500,
+    "DurationInDays": 365,
+    "MaxSubscriptionsPerClient": 1
+  }
+]

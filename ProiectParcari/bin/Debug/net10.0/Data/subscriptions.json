@@ -1,0 +1,170 @@
+[
+  {
+    "Id": "a3b5be96-cb89-44a2-be44-296d7095b4a9",
+    "Client": {
+      "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+      "Username": "client",
+      "PasswordHash": "client123",
+      "Role": "Client"
+    },
+    "Type": {
+      "Id": "08fc8897-db36-4ea0-8f2c-828bc08ee1f1",
+      "Name": "Anual",
+      "Price": 500,
+      "DurationInDays": 365,
+      "MaxSubscriptionsPerClient": 1
+    },
+    "Zone": {
+      "Id": "f82aafe8-c577-48f6-a28c-fbb8258a7a93",
+      "Name": "Zona A",
+      "Capacity": 50
+    },
+    "StartDate": "2026-01-21T18:16:21.3751199+02:00",
+    "EndDate": "2027-01-21T18:16:21.3751199+02:00",
+    "Status": 2
+  },
+  {
+    "Id": "0256ca12-41b4-4629-ac56-d760a712254f",
+    "Client": {
+      "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+      "Username": "client",
+      "PasswordHash": "client123",
+      "Role": "Client"
+    },
+    "Type": {
+      "Id": "e419e0d4-c002-4bff-94f0-7e7f5b760a2f",
+      "Name": "Lunar",
+      "Price": 50,
+      "DurationInDays": 30,
+      "MaxSubscriptionsPerClient": 0
+    },
+    "Zone": {
+      "Id": "bf79d0ed-d34c-42bc-a11d-bd539138d822",
+      "Name": "Zona A",
+      "Capacity": 50
+    },
+    "StartDate": "2026-01-01T00:00:00",
+    "EndDate": "2026-01-31T00:00:00",
+    "Status": 2
+  },
+  {
+    "Id": "c193d22a-4b0f-49ff-8fa6-6eb543f32544",
+    "Client": {
+      "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+      "Username": "client",
+      "PasswordHash": "client123",
+      "Role": "Client"
+    },
+    "Type": {
+      "Id": "08fc8897-db36-4ea0-8f2c-828bc08ee1f1",
+      "Name": "Anual",
+      "Price": 500,
+      "DurationInDays": 365,
+      "MaxSubscriptionsPerClient": 1
+    },
+    "Zone": {
+      "Id": "f82aafe8-c577-48f6-a28c-fbb8258a7a93",
+      "Name": "Zona A",
+      "Capacity": 50
+    },
+    "StartDate": "2026-01-21T18:16:42.4279514+02:00",
+    "EndDate": "2027-01-21T18:16:42.4279514+02:00",
+    "Status": 2
+  },
+  {
+    "Id": "807a31ca-f7f2-4efc-9c60-03e2c5e94f20",
+    "Client": {
+      "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+      "Username": "client",
+      "PasswordHash": "client123",
+      "Role": "Client"
+    },
+    "Type": {
+      "Id": "08fc8897-db36-4ea0-8f2c-828bc08ee1f1",
+      "Name": "Anual",
+      "Price": 500,
+      "DurationInDays": 365,
+      "MaxSubscriptionsPerClient": 1
+    },
+    "Zone": {
+      "Id": "f82aafe8-c577-48f6-a28c-fbb8258a7a93",
+      "Name": "Zona A",
+      "Capacity": 50
+    },
+    "StartDate": "2026-01-21T20:36:00.4881189+02:00",
+    "EndDate": "2027-01-21T20:36:00.4881189+02:00",
+    "Status": 2
+  },
+  {
+    "Id": "bfe045f8-7640-4820-bbbb-33de1a383953",
+    "Client": {
+      "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+      "Username": "client",
+      "PasswordHash": "client123",
+      "Role": "Client"
+    },
+    "Type": {
+      "Id": "08fc8897-db36-4ea0-8f2c-828bc08ee1f1",
+      "Name": "Anual",
+      "Price": 500,
+      "DurationInDays": 365,
+      "MaxSubscriptionsPerClient": 1
+    },
+    "Zone": {
+      "Id": "f82aafe8-c577-48f6-a28c-fbb8258a7a93",
+      "Name": "Zona A",
+      "Capacity": 50
+    },
+    "StartDate": "2026-01-21T20:36:48.58628+02:00",
+    "EndDate": "2027-01-21T20:36:48.58628+02:00",
+    "Status": 2
+  },
+  {
+    "Id": "e5bd123c-ed50-4ccd-8c82-f4c32ba3cdcd",
+    "Client": {
+      "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+      "Username": "client",
+      "PasswordHash": "client123",
+      "Role": "Client"
+    },
+    "Type": {
+      "Id": "08fc8897-db36-4ea0-8f2c-828bc08ee1f1",
+      "Name": "Anual",
+      "Price": 500,
+      "DurationInDays": 365,
+      "MaxSubscriptionsPerClient": 1
+    },
+    "Zone": {
+      "Id": "f82aafe8-c577-48f6-a28c-fbb8258a7a94",
+      "Name": "Zona B",
+      "Capacity": 30
+    },
+    "StartDate": "2026-01-22T17:49:24.0495502+02:00",
+    "EndDate": "2027-01-22T17:49:24.0495502+02:00",
+    "Status": 0
+  },
+  {
+    "Id": "46dbdcb3-e2c3-43d4-837f-183cf969fa35",
+    "Client": {
+      "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+      "Username": "client",
+      "PasswordHash": "client123",
+      "Role": "Client"
+    },
+    "Type": {
+      "Id": "e419e0d4-c002-4bff-94f0-7e7f5b760a2f",
+      "Name": "Lunar",
+      "Price": 50,
+      "DurationInDays": 30,
+      "MaxSubscriptionsPerClient": 0
+    },
+    "Zone": {
+      "Id": "bf79d0ed-d34c-42bc-a11d-bd539138d822",
+      "Name": "Zona A",
+      "Capacity": 50
+    },
+    "StartDate": "2026-01-22T17:50:06.8708167+02:00",
+    "EndDate": "2026-02-21T17:50:06.8708167+02:00",
+    "Status": 2
+  }
+]

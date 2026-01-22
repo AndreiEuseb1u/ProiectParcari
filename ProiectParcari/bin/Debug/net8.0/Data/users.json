@@ -1,0 +1,14 @@
+[
+  {
+    "Id": "5d1b1d06-2bc2-4f15-8d6c-339d4a88c449",
+    "Username": "admin",
+    "PasswordHash": "admin123",
+    "Role": "Admin"
+  },
+  {
+    "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+    "Username": "client",
+    "PasswordHash": "client123",
+    "Role": "Client"
+  }
+]

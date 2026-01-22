@@ -1,0 +1,40 @@
+[
+  {
+    "Id": "f82aafe8-c577-48f6-a28c-fbb8258a7a92",
+    "Name": "Parcare prefectura",
+    "Zones": [
+      {
+        "Id": "f82aafe8-c577-48f6-a28c-fbb8258a7a93",
+        "Name": "Zona A",
+        "Capacity": 60
+      },
+      {
+        "Id": "f82aafe8-c577-48f6-a28c-fbb8258a7a94",
+        "Name": "Zona B",
+        "Capacity": 30
+      }
+    ]
+  },
+  {
+    "Id": "6be4fede-7716-408e-aa46-bea937619690",
+    "Name": "Parcare mol",
+    "Zones": [
+      {
+        "Id": "6be4fede-7716-408e-aa46-bea937619691",
+        "Name": "Zona C",
+        "Capacity": 40
+      }
+    ]
+  },
+  {
+    "Id": "907586fc-12ca-4641-864e-8323a0c73771",
+    "Name": "Parcare primarie",
+    "Zones": [
+      {
+        "Id": "57422c7c-1ceb-42f9-b88a-fcc00860fa6b",
+        "Name": "Zona A",
+        "Capacity": 10
+      }
+    ]
+  }
+]

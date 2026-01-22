@@ -1,0 +1,26 @@
+[
+    {
+        "Id": "0256ca12-41b4-4629-ac56-d760a712254f",
+        "Client": {
+            "Id": "8973a5c3-aee7-445d-86cc-6ba684743660",
+            "Username": "client",
+            "PasswordHash": "client123",
+            "Role": "Client"
+        },
+        "Type": {
+            "Id": "e419e0d4-c002-4bff-94f0-7e7f5b760a2f",
+            "Name": "Lunar",
+            "Price": 50,
+            "DurationInDays": 30,
+            "MaxZonesAllowed": 1
+        },
+        "Zone": {
+            "Id": "bf79d0ed-d34c-42bc-a11d-bd539138d822",
+            "Name": "Zona A",
+            "Capacity": 50
+        },
+        "StartDate": "2026-01-01T00:00:00",
+        "EndDate": "2026-01-31T00:00:00",
+        "Status": 0
+    }
+]
